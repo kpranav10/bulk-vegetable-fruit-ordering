@@ -1,5 +1,6 @@
 # Bulk Vegetable/Fruit Ordering Platform
 
+
 A simple web application for bulk ordering of vegetables and fruits. Buyers can browse products, place orders, and track their order status. Admins can view all orders and update their delivery status.
 
 ## Tech Stack

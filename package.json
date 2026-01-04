@@ -1,0 +1,10 @@
+{
+  "name": "bulk-vegetable-fruit-ordering",
+  "version": "1.0.0",
+  "description": "Bulk Vegetable/Fruit Ordering Platform",
+  "scripts": {
+    "install": "cd frontend && npm install",
+    "build": "cd frontend && npm install && npm run build"
+  }
+}
+
